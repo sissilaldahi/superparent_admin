@@ -1,0 +1,6 @@
+@SuperParentAdminApi_HostAddress = http://localhost:5208
+
+GET {{SuperParentAdminApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

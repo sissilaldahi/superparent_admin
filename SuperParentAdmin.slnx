@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="superparent-admin-client/superparent-admin-client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="SuperParentAdminApi/SuperParentAdminApi.csproj" />
+</Solution>
